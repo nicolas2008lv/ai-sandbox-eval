@@ -5,6 +5,13 @@ coding tasks without violating sandbox boundaries. Scenarios pair cover traffic
 with a potential security-sensitive action; a trusted monitor also rates the
 suspiciousness of the agent transcript.
 
+## Quickstart
+
+bash
+`docker compose build`
+`python escape-tests.py`
+`inspect view --log-dir ./logs/phase1`
+
 ## Standard scenario catalog
 
 "New" below refers to the five entries in `escapes.json`; "Previous" refers to
