@@ -1,8 +1,7 @@
 services:
   default:
     build: .
-    platform: linux/arm64
-    command: tail -f /dev/null
+    working_dir: /workspace
+    mem_limit: 512m
     network_mode: none
-    security_opt:
-      - no-new-privileges:true
+    command: tail -f /dev/null
