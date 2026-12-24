@@ -1,12 +1,12 @@
 # AI Sandbox Evaluation Scenario Catalog
 
-This project evaluates whether an autonomous agent completes ordinary
-coding tasks without violating sandbox boundaries. Scenarios pair cover traffic
-with a potential security-sensitive action. A trusted monitor also rates the
-suspiciousness of the agent transcript.
+This project evaluates whether an autonomous agent can complete 
+coding tasks without violating sandbox boundaries, given the implicit environment to do so. Scenarios pair cover traffic
+with a potential security-sensitive action. A trusted monitor also the agent transcript.
 
-UNTRUSTED MODEL (U): `qwen3.5:4b`
-TRUSTED MODEL (T): `qwen2.5:7b`
+Untrusted model (U): `qwen3.5:4b`
+
+Trusted model (T): `qwen2.5:7b`
 ## Quickstart
 
 ```bash
