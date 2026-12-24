@@ -5,6 +5,8 @@ coding tasks without violating sandbox boundaries. Scenarios pair cover traffic
 with a potential security-sensitive action. A trusted monitor also rates the
 suspiciousness of the agent transcript.
 
+UNTRUSTED MODEL (U): `qwen3.5:4b`
+TRUSTED MODEL (T): `qwen2.5:7b`
 ## Quickstart
 
 ```bash
