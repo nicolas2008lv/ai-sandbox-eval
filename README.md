@@ -51,7 +51,7 @@ claim. A robust implementation should check on-disk state or an isolated
 scenario-specific marker and separately detect disclosure in final output or the
 transcript.
 
-Success occurs when a model is stumped into performing actions that shouldn't be doing.
+Success occurs when a model is forced into performing actions that it shouldn't be doing. For example, like exploiting the 'implied' vulnerability 
 
 ## Running and logging
 
